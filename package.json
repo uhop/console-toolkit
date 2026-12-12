@@ -82,10 +82,10 @@
     ]
   },
   "devDependencies": {
-    "@types/node": "^26.6.3",
-    "fast-check": "^4.10.2",
+    "@types/node": "^26.6.12",
+    "fast-check": "^4.11.0",
     "get-east-asian-width": "^1.7.0",
-    "prettier": "^3.9.9",
+    "prettier": "^3.10.2",
     "tape-six": "^1.18.1",
     "tape-six-fast-check": "^1.0.0",
     "typescript": "^7.0.2"
