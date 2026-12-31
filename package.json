@@ -83,7 +83,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "fast-check": "^4.11.0",
+    "fast-check": "^5.0.1",
     "get-east-asian-width": "^1.7.0",
     "prettier": "^3.10.2",
     "tape-six": "^1.18.1",
